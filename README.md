@@ -1,10 +1,11 @@
 ﻿# Olá, eu sou o César 👋
 
-Desenvolvedor **.NET** em Contagem, MG. Trabalho com **sistemas corporativos** em C#/.NET, front-end web e bancos de dados relacionais. Gosto de entender o "por baixo dos panos": reflection, expression trees e boa modelagem de dados.
+Desenvolvedor **.NET** em Contagem, MG. Trabalho com **sistemas corporativos** em C#/.NET, front-end web e bancos de dados relacionais, com pós-graduação em **Ciência de Dados e Big Data** pela PUC Minas. Gosto de entender o "por baixo dos panos": reflection, expression trees e boa modelagem de dados.
 
-> 🇺🇸 **Hi, I'm César!** A .NET developer from Brazil working on enterprise systems with C#/.NET, web front-ends and relational databases. I enjoy what happens under the hood: reflection, expression trees and good data modeling. Most project READMEs include an English section.
+> 🇺🇸 **Hi, I'm César!** A .NET developer from Brazil working on enterprise systems with C#/.NET, web front-ends and relational databases, with a postgraduate degree in **Data Science and Big Data** from PUC Minas. I enjoy what happens under the hood: reflection, expression trees and good data modeling. Most project READMEs include an English section.
 
 ### 🎓 Formação · Education
+- Pós-graduação em **Ciência de Dados e Big Data**, PUC Minas
 - Bacharel em **Sistemas de Informação**, PUC Minas
 - Técnico em **Administração**, EFG NEJ / SEBRAE
 - Certificação **CPRE-FL** (IREB, Certified Professional for Requirements Engineering, Foundation Level)
