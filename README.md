@@ -1,60 +1,33 @@
+# Olá, eu sou o César 👋
 
-# Hello,  Welcome to My GitHub! 
+Desenvolvedor **.NET** em Contagem, MG. Trabalho com **sistemas corporativos** em C#/.NET, front-end web e bancos de dados relacionais. Gosto de entender o "por baixo dos panos": reflection, expression trees e boa modelagem de dados.
 
- <ul>
-    <li> Bachelor in Information Systems from PUC Minas University 🎓</li>
-    <li> Administration Technician from EFG NEJ - SEBRAE  🎓 </li>
- </ul>
+> 🇺🇸 **Hi, I'm César!** A .NET developer from Brazil working on enterprise systems with C#/.NET, web front-ends and relational databases. I enjoy what happens under the hood: reflection, expression trees and good data modeling. Most project READMEs include an English section.
 
- 
-### Contacts :
+### 🎓 Formação · Education
+- Bacharel em **Sistemas de Informação**, PUC Minas
+- Técnico em **Administração**, EFG NEJ / SEBRAE
+- Certificação **CPRE-FL** (IREB, Certified Professional for Requirements Engineering, Foundation Level)
 
-<div>
-<a href = "mailto:contato@cesarh.oncala"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/cesaroncala" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-<a href="https://wa.me/5531987904636" rel="nofollow"><img src="https://camo.githubusercontent.com/d9d4db0a25f6d41d6ef282c6adc2f9bd5b31201ef00ba580f5a945da4063a937/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f57686174734170702d3235443336363f7374796c653d666f722d7468652d6261646765266c6f676f3d7768617473617070266c6f676f436f6c6f723d7768697465" alt="WhatsApp" data-canonical-src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white" style="max-width: 100%;"></a>
-</div>
+### 🛠️ Tecnologias · Tech stack
 
-  
-  ### Certifications
-  - CPRE-FL 
+[![Tech stack](https://skillicons.dev/icons?i=cs,dotnet,js,ts,angular,react,jquery,py,postgres,mysql,docker,git&perline=12)](https://skillicons.dev)
 
- ### I have knowledge in these technologies 💻
-<p> 
- 
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat&logo=dotnet&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB)
 
-<img src="https://cdn.worldvectorlogo.com/logos/c--4.svg" alt="C#" height="33" style="vertical-align:top; margin:4px"> 
- 
- <img src="https://cdn.worldvectorlogo.com/logos/dot-net-core-7.svg" alt=".NET" height="33" style="vertical-align:top; margin:4px"> 
+### ⭐ Projetos em destaque · Featured projects
 
-  <img src="https://cdn.worldvectorlogo.com/logos/netframework-1.svg" alt=".NET" height="33" style="vertical-align:top; margin:4px"> 
- 
-<img src="https://cdn.worldvectorlogo.com/logos/logo-javascript.svg" alt="JS" height="33" style="vertical-align:top; margin:4px;">
-  
-<img src="https://cdn.worldvectorlogo.com/logos/typescript.svg" alt="Typescript" height="31" style="vertical-align:top; margin:4px;">   
+| Projeto | Descrição |
+|---|---|
+| [AutoCleanUpPC](https://github.com/CesarOncala/AutoCleanUpPC) | Serviço do Windows em .NET 9 que limpa o PC automaticamente e gera um relatório do espaço liberado |
+| [Api-Stefanini](https://github.com/CesarOncala/Api-Stefanini) | API .NET 6 em camadas (estilo DDD) com EF Core, SQL Server e validação de domínio |
+| [Reflection](https://github.com/CesarOncala/Reflection) | Getters e setters dinâmicos compilados com Expression Trees |
+| [Biblioteca-EF-Core-](https://github.com/CesarOncala/Biblioteca-EF-Core-) | API de biblioteca com EF Core + PostgreSQL, Fluent API e chaves compostas |
+| [PokedexAngular](https://github.com/CesarOncala/PokedexAngular) | Pokédex em Angular + PrimeNG com paginação e busca · [demo](https://pokedex-angular-self.vercel.app/pokemons) |
 
-   <img src="https://icons-for-free.com/iconfiles/png/512/vscode+icons+type+angular-1324451232424045372.png" alt="Angular" height="35" style="vertical-align:top; margin:4px">
- 
- <img src="https://cdn.worldvectorlogo.com/logos/react-native-1.svg" alt="React Native" height="34" style="vertical-align:top; margin:4px;">   
- 
- <img src="https://cdn.worldvectorlogo.com/logos/jquery-4.svg" alt="Jquery" height="33" style="vertical-align:top; margin:4px">
-       
- 
- <img src="https://img.favpng.com/25/1/22/microsoft-sql-server-database-microsoft-corporation-application-software-png-favpng-vTJVuHCzMsyVhv07AjTXMqwh7.jpg" alt="SQL Server" height="33" style="vertical-align:top; margin:4px;">
- 
-  <img src="https://cdn.worldvectorlogo.com/logos/mysql-6.svg" alt="MySQL" height="33" style="vertical-align:top; margin:4px;">
+### 📫 Contato · Contact
 
-
- <img src="https://cdn.worldvectorlogo.com/logos/postgresql.svg" alt="Postgree" height="33" style="vertical-align:top; margin:4px;">
-
- 
-   <img src="https://cdn4.iconfinder.com/data/icons/logos-and-brands/512/267_Python_logo-512.png" alt="Python" height="33" style="vertical-align:top; margin:4px">
- 
-
-
-  </p>
-
-
-  
-
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cesaroncala)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cesarh.oncala@gmail.com)
