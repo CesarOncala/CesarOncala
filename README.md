@@ -22,11 +22,14 @@ Desenvolvedor **.NET** em Contagem, MG. Trabalho com **sistemas corporativos** e
 
 | Projeto | Descrição |
 |---|---|
-| [AutoCleanUpPC](https://github.com/CesarOncala/AutoCleanUpPC) | Serviço do Windows em .NET 9 que limpa o PC automaticamente e gera um relatório do espaço liberado |
+| [alexa-smart-brain](https://github.com/CesarOncala/alexa-smart-brain) | Skill de Alexa em pt-BR que responde perguntas livres com LLM (Groq / Llama 3.3) em AWS Lambda |
+| [TCCDBV](https://github.com/CesarOncala/TCCDBV) + [Desbravadores](https://github.com/CesarOncala/Desbravadores) | TCC: app React Native para gestão de clube de Desbravadores, com API ASP.NET Core, JWT e SQL Server |
+| [Clinica-Viva-Bem](https://github.com/CesarOncala/Clinica-Viva-Bem) | Sistema web de agendamento de consultas em ASP.NET Core MVC, EF Core e MySQL |
 | [Api-Stefanini](https://github.com/CesarOncala/Api-Stefanini) | API .NET 6 em camadas (estilo DDD) com EF Core, SQL Server e validação de domínio |
-| [Reflection](https://github.com/CesarOncala/Reflection) | Getters e setters dinâmicos compilados com Expression Trees |
-| [Biblioteca-EF-Core](https://github.com/CesarOncala/Biblioteca-EF-Core) | API de biblioteca com EF Core + PostgreSQL, Fluent API e chaves compostas |
 | [PokedexAngular](https://github.com/CesarOncala/PokedexAngular) | Pokédex em Angular + PrimeNG com paginação e busca · [demo](https://pokedex-angular-self.vercel.app/pokemons) |
+| [AutoCleanUpPC](https://github.com/CesarOncala/AutoCleanUpPC) | Serviço do Windows em .NET 9 que limpa o PC automaticamente e gera um relatório do espaço liberado |
+
+Também: [Reflection](https://github.com/CesarOncala/Reflection) e [Tree-Expressions](https://github.com/CesarOncala/Tree-Expressions) (Expression Trees em C#) · [Biblioteca-EF-Core](https://github.com/CesarOncala/Biblioteca-EF-Core) (EF Core + PostgreSQL) · [IA-Api](https://github.com/CesarOncala/IA-Api) (clientes Gemini e Groq) · [Moveit-next](https://github.com/CesarOncala/Moveit-next) ([demo](https://moveit-next-mauve-iota.vercel.app/))
 
 ### 📫 Contato · Contact
 
