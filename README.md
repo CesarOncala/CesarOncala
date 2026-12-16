@@ -1,4 +1,4 @@
-# Olá, eu sou o César 👋
+﻿# Olá, eu sou o César 👋
 
 Desenvolvedor **.NET** em Contagem, MG. Trabalho com **sistemas corporativos** em C#/.NET, front-end web e bancos de dados relacionais. Gosto de entender o "por baixo dos panos": reflection, expression trees e boa modelagem de dados.
 
@@ -24,7 +24,7 @@ Desenvolvedor **.NET** em Contagem, MG. Trabalho com **sistemas corporativos** e
 | [AutoCleanUpPC](https://github.com/CesarOncala/AutoCleanUpPC) | Serviço do Windows em .NET 9 que limpa o PC automaticamente e gera um relatório do espaço liberado |
 | [Api-Stefanini](https://github.com/CesarOncala/Api-Stefanini) | API .NET 6 em camadas (estilo DDD) com EF Core, SQL Server e validação de domínio |
 | [Reflection](https://github.com/CesarOncala/Reflection) | Getters e setters dinâmicos compilados com Expression Trees |
-| [Biblioteca-EF-Core-](https://github.com/CesarOncala/Biblioteca-EF-Core-) | API de biblioteca com EF Core + PostgreSQL, Fluent API e chaves compostas |
+| [Biblioteca-EF-Core](https://github.com/CesarOncala/Biblioteca-EF-Core) | API de biblioteca com EF Core + PostgreSQL, Fluent API e chaves compostas |
 | [PokedexAngular](https://github.com/CesarOncala/PokedexAngular) | Pokédex em Angular + PrimeNG com paginação e busca · [demo](https://pokedex-angular-self.vercel.app/pokemons) |
 
 ### 📫 Contato · Contact
